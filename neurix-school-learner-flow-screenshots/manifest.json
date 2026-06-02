@@ -1,0 +1,92 @@
+[
+  {
+    "index": 0,
+    "file": "00_initial-learner-choice.png",
+    "label": "initial learner choice",
+    "action": "Loaded onboarding start screen",
+    "url": "http://127.0.0.1:8765/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  },
+  {
+    "index": 1,
+    "file": "01_selected-school-learner.png",
+    "label": "selected school learner",
+    "action": "Clicked School Learner",
+    "url": "http://127.0.0.1:8765/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  },
+  {
+    "index": 2,
+    "file": "02_grade-screen.png",
+    "label": "grade screen",
+    "action": "Clicked Continue to grade selection",
+    "url": "http://127.0.0.1:8765/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  },
+  {
+    "index": 3,
+    "file": "03_selected-grade-6.png",
+    "label": "selected grade 6",
+    "action": "Clicked Grade 6",
+    "url": "http://127.0.0.1:8765/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  },
+  {
+    "index": 4,
+    "file": "04_subjects-screen.png",
+    "label": "subjects screen",
+    "action": "Clicked Continue with Grade 6",
+    "url": "http://127.0.0.1:8765/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  },
+  {
+    "index": 5,
+    "file": "05_goals-screen.png",
+    "label": "goals screen",
+    "action": "Clicked Continue using default subjects",
+    "url": "http://127.0.0.1:8765/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  },
+  {
+    "index": 6,
+    "file": "06_formats-screen.png",
+    "label": "formats screen",
+    "action": "Clicked Continue using default goals",
+    "url": "http://127.0.0.1:8765/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  },
+  {
+    "index": 7,
+    "file": "07_support-screen.png",
+    "label": "support screen",
+    "action": "Clicked Continue using default learning formats",
+    "url": "http://127.0.0.1:8765/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  },
+  {
+    "index": 8,
+    "file": "08_recap-screen.png",
+    "label": "recap screen",
+    "action": "Clicked Continue using default support choices",
+    "url": "http://127.0.0.1:8765/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  },
+  {
+    "index": 9,
+    "file": "09_dashboard.png",
+    "label": "dashboard",
+    "action": "Clicked Start your first session",
+    "url": "http://127.0.0.1:8765/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  }
+]
