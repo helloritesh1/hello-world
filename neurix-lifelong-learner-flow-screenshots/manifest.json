@@ -1,0 +1,83 @@
+[
+  {
+    "index": 0,
+    "file": "00_initial-learner-choice.png",
+    "label": "initial learner choice",
+    "action": "Loaded onboarding start screen",
+    "url": "http://127.0.0.1:8768/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  },
+  {
+    "index": 1,
+    "file": "01_selected-lifelong-learner.png",
+    "label": "selected lifelong learner",
+    "action": "Clicked Lifelong Learner",
+    "url": "http://127.0.0.1:8768/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  },
+  {
+    "index": 2,
+    "file": "02_interests-screen.png",
+    "label": "interests screen",
+    "action": "Clicked Continue to interests selection",
+    "url": "http://127.0.0.1:8768/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  },
+  {
+    "index": 3,
+    "file": "03_selected-interest-ai-emerging-tech.png",
+    "label": "selected interest ai emerging tech",
+    "action": "Clicked AI & Emerging Tech as interest",
+    "url": "http://127.0.0.1:8768/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  },
+  {
+    "index": 4,
+    "file": "04_goals-screen.png",
+    "label": "goals screen",
+    "action": "Clicked Continue with selected interest",
+    "url": "http://127.0.0.1:8768/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  },
+  {
+    "index": 5,
+    "file": "05_formats-screen.png",
+    "label": "formats screen",
+    "action": "Clicked Continue using default goals",
+    "url": "http://127.0.0.1:8768/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  },
+  {
+    "index": 6,
+    "file": "06_support-screen.png",
+    "label": "support screen",
+    "action": "Clicked Continue using default learning formats",
+    "url": "http://127.0.0.1:8768/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  },
+  {
+    "index": 7,
+    "file": "07_recap-screen.png",
+    "label": "recap screen",
+    "action": "Clicked Continue using default support choices",
+    "url": "http://127.0.0.1:8768/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  },
+  {
+    "index": 8,
+    "file": "08_dashboard.png",
+    "label": "dashboard",
+    "action": "Clicked Start your first session",
+    "url": "http://127.0.0.1:8768/neurix-onboarding-to-dashboard.html",
+    "viewport": "1440x1100",
+    "full_page": false
+  }
+]
